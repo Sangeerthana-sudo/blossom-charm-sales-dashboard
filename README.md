@@ -6,7 +6,7 @@ An interactive sales dashboard for a girls' accessories e-commerce brand. It sho
 
 > **Data note:** The data is synthetic practice data generated for learning. It is not real company data.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](https://github.com/Sangeerthana-sudo/blossom-charm-sales-dashboard/commit/9ea756697617fbbb50bb685c938b638cc22f9316)
 
 ## Business questions
 1. What are the monthly revenue and profit?
