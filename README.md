@@ -50,7 +50,7 @@ Power Query cleaning · star-schema modelling · DAX measures · KPI cards and s
 
 ## How to open
 1. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free, Windows).
-2. Open `Project1_BlossomCharm.pbix`.
+2. Open [`Project1_BlossomCharm.pbix`](https://github.com/Sangeerthana-sudo/blossom-charm-sales-dashboard/blob/main/Blossom%20Charm.pbix).
 3. If a data-source error appears: Home > Transform data > Data source settings > Change Source, and point to the `data/` folder.
 
 ## Repository structure
