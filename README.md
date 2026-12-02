@@ -62,4 +62,4 @@ Power Query cleaning · star-schema modelling · DAX measures · KPI cards and s
 ```
 
 ## Author
-Kichu (Sangeerthana Parayi) · LinkedIn: _add your link_
+Kichu (Sangeerthana Parayi) · LinkedIn: linkedin.com/in/sangeerthana-parayi-834917243
